@@ -1,0 +1,13 @@
+# Local research downloads and desktop metadata
+.DS_Store
+/AI-Trading-Research-Offline.zip
+/AI-Trading-Research/downloads/videos/
+/AI-Trading-Research/downloads/documents/*.pdf
+/AI-Trading-Research/downloads/SHA256SUMS.txt
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key

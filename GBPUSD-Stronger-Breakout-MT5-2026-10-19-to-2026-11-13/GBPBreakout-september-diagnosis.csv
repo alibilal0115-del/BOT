@@ -1,0 +1,2 @@
+variant,native_net_usd,native_equity_drawdown_usd,broker_commissions_and_fees_usd,estimated_roundtrip_fees_usd,after_estimated_fees_net_usd,after_estimated_fees_equity_dd_usd,trades,max_simultaneous_positions,bad_entry_deals,ticks_seen,loaded_events,consolidation_rejections,ending_balance,ending_equity
+september-diagnosis,-1.8399999999999999,2.8799999999901047,0.0,6.720000000000005,-8.560000000000006,9.040000000008149,84,2,0,7906945,52,1794,99998.16,99998.16

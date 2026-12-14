@@ -1,0 +1,9 @@
+case,position,opening_deal,closing_deal,entry_time_broker,exit_time_broker,side,lots,entry_price,exit_price,initial_stop,initial_target,stop_at_exit,exit_type,holding_seconds,spread_usd_per_oz,closed_m1_bars,signed_three_minute_move_usd_per_oz,passes_impulse,passes_two_bar_reversal,native_usd,net_at_0_30_usd,net_at_0_45_usd
+march-control,2,2,3,2025.03.10 12:33:00,2025.03.10 12:33:48,sell,0.01,2900.329,2899.484,2901.96,2897.883,2899.395,ADJUSTED_SL,48,0.38600000,17,2.550,True,False,0.85,0.55,0.40
+march-control,4,4,5,2025.03.10 12:34:00,2025.03.10 12:34:25,sell,0.01,2898.499,2900.431,2900.384,2895.672,2900.384,INITIAL_SL,25,0.35600000,17,3.470,True,False,-1.93,-2.23,-2.38
+march-control,6,6,7,2025.03.13 17:02:00,2025.03.13 17:03:02,buy,0.01,2972.135,2969.325,2969.331,2976.34,2969.331,INITIAL_SL,62,0.48000000,17,2.530,True,False,-2.81,-3.11,-3.26
+april-control,2,2,3,2025.04.09 03:50:00,2025.04.09 03:52:06,sell,0.01,2970.405,2973.005,2972.964,2966.567,2972.964,INITIAL_SL,126,0.50000000,17,2.020,True,False,-2.60,-2.90,-3.05
+april-control,4,4,5,2025.04.09 19:20:00,2025.04.09 19:20:43,buy,0.01,3082.965,3083.371,3080.543,3086.598,3083.595,ADJUSTED_SL,43,0.50000000,17,4.020,True,False,0.41,0.11,-0.04
+april-control,6,6,7,2025.04.09 19:21:00,2025.04.09 19:23:45,buy,0.01,3084.725,3085.625,3082.481,3088.091,3085.645,ADJUSTED_SL,165,0.46000000,17,4.840,True,False,0.90,0.60,0.45
+april-control,8,8,9,2025.04.10 22:32:00,2025.04.10 22:33:17,buy,0.01,3167.595,3168.445,3165.334,3170.987,3168.475,ADJUSTED_SL,77,0.39000000,17,3.500,True,False,0.85,0.55,0.40
+april-control,10,10,11,2025.04.10 22:58:00,2025.04.10 23:00:01,buy,0.01,3174.765,3172.385,3172.552,3178.084,3172.552,INITIAL_SL,121,0.47000000,17,1.870,False,False,-2.38,-2.68,-2.83

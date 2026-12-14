@@ -1,0 +1,5 @@
+variant,tick_count,trade_count,percent_of_current_trade_count,native_demo_net_usd,estimated_fees_usd,net_after_fees_usd,worst_equity_drawdown_after_fees_usd,max_open_positions
+baseline,6587811,203,100.00,-0.52,16.24,-16.76,17.32,2
+loose,6587811,146,71.92,-1.24,11.68,-12.92,13.40,2
+stronger,6587811,127,62.56,-2.21,10.16,-12.37,12.53,2
+september-diagnosis,7906980,84,,-1.84,6.72,-8.56,9.04,2

@@ -1,0 +1,2 @@
+variant,native_net_usd,native_equity_drawdown_usd,broker_commissions_and_fees_usd,estimated_roundtrip_fees_usd,after_estimated_fees_net_usd,after_estimated_fees_equity_dd_usd,trades,max_simultaneous_positions,bad_entry_deals,ticks_seen,loaded_events,consolidation_rejections,ending_balance,ending_equity
+stronger,-2.209999999999999,5.180000000007567,0.0,10.15999999999996,-12.369999999999958,12.529999999998836,127,2,0,6587748,54,2151,99997.79,99997.79

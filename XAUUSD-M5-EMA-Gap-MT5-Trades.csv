@@ -1,0 +1,7 @@
+case,position,opening_deal,closing_deal,entry_time_broker,exit_time_broker,side,lots,entry_price,exit_price,initial_stop,initial_target,stop_at_exit,exit_type,holding_seconds,spread_usd_per_oz,closed_m1_bars,signed_three_minute_move_usd_per_oz,passes_impulse,passes_two_bar_reversal,native_usd,net_at_0_30_usd,net_at_0_45_usd
+january-control,2,2,3,2025.01.23 11:37:00,2025.01.23 11:37:58,sell,0.01,2740.898,2742.525,2742.498,2738.498,2742.498,INITIAL_SL,58,0.29700000,17,2.707,True,False,-1.63,-1.93,-2.08
+february-control,2,2,3,2025.02.10 09:16:00,2025.02.10 09:21:00,buy,0.01,2889.895,2889.715,2888.295,2892.295,2888.295,EXPERT,300,0.30000000,17,1.330,False,False,-0.18,-0.48,-0.63
+february-control,4,4,5,2025.02.10 19:08:03,2025.02.10 19:13:03,sell,0.01,2900.865,2900.435,2902.465,2898.465,2902.465,EXPERT,300,0.39000000,17,0.940,False,False,0.43,0.13,-0.02
+february-control,6,6,7,2025.02.12 16:27:00,2025.02.12 16:32:00,buy,0.01,2895.235,2894.835,2892.394,2899.497,2892.394,EXPERT,300,0.49000000,17,2.860,True,False,-0.40,-0.70,-0.85
+february-control,8,8,9,2025.02.12 18:53:01,2025.02.12 18:55:02,buy,0.01,2900.102,2900.745,2898.502,2902.502,2900.745,ADJUSTED_SL,121,0.35700000,17,0.907,False,False,0.64,0.34,0.19
+february-control,10,10,11,2025.02.13 10:15:00,2025.02.13 10:15:40,sell,0.01,2910.415,2912.705,2912.595,2907.146,2912.595,INITIAL_SL,40,0.46000000,17,4.850,True,False,-2.29,-2.59,-2.74
